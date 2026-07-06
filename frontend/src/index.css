@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+	--background: 255 255 255;
+	--foreground: 17 24 39;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root {
+		--background: 17 24 39;
+		--foreground: 243 244 246;
+	}
+}
+
+html,
+body,
+#root {
+	height: 100%;
+}
+
+body {
+	@apply bg-[rgb(var(--background))] text-[rgb(var(--foreground))] antialiased;
+}
